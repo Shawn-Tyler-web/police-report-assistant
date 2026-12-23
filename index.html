@@ -8,7 +8,7 @@
 <meta name="description" content="海外でのスリ・盗難被害を現地警察に伝えるためのAI用プロンプトを、日本語入力だけで作成する無料ツール。">
 <title>海外盗難 届け出サポート | Shawn Tyler</title>
 <style>
-:root{color-scheme:light;--ink:#17313c;--muted:#516670;--accent:#076a68;--line:#d4dfe0;--bg:#f2f6f5;--white:#fff}*{box-sizing:border-box}body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink)}header{background:#123e50;color:white;padding:26px 20px 32px}.wrap{max-width:680px;margin:auto}header .brand{font-size:14px;letter-spacing:.03em;color:#c4e4df;margin:0 0 10px}h1{font-size:clamp(26px,5.4vw,34px);line-height:1.25;margin:0 0 12px}header p{margin:0;color:#e3eff0}main{padding:18px 14px 36px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(16px,4vw,26px);margin-bottom:15px}h2{font-size:20px;line-height:1.35;margin:0 0 14px}p{margin:8px 0}.steps{display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0;margin:0 0 15px;font-weight:700;font-size:14px}.steps li{flex:1;min-width:95px;display:flex;align-items:center;gap:7px}.steps span{background:#e0f0ed;color:#075d59;border-radius:50%;width:27px;height:27px;display:grid;place-items:center;flex:none}.notice{padding:12px 14px;border-left:4px solid #63858b;background:#eaf1f2;border-radius:4px 9px 9px 4px;color:#284954;font-size:14px;margin:0 0 18px}.field{margin:0 0 17px}label{display:block;font-weight:700;margin-bottom:5px}label small{color:var(--muted);font-weight:400;font-size:13px;margin-left:5px}input,select,textarea,button{font:inherit}input,select,textarea{display:block;width:100%;background:#fff;border:1px solid #9faeb0;border-radius:8px;padding:11px 12px;min-height:48px;color:var(--ink)}textarea{resize:vertical;min-height:100px}select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='m5 8 5 5 5-5' fill='none' stroke='%23516670' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:36px}::placeholder{color:#6d7e85;opacity:1}input:focus,textarea:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid #96d2ca;outline-offset:2px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.help{font-size:13px;margin:5px 0 0;color:var(--muted)}button,.action{display:block;border-radius:9px;min-height:50px;font-weight:700;text-decoration:none;text-align:center;padding:12px 14px;cursor:pointer;border:1px solid transparent;width:100%}.primary{background:var(--accent);color:white}.secondary{background:#fff;border-color:#9eb7b8;color:#075d59}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.action{font-size:14px;min-width:0;padding:10px 5px}.sub{font-size:14px;color:var(--muted)}details{margin-top:14px}summary{cursor:pointer;font-weight:700;color:#075d59;padding:7px 0}#output{font-size:14px;min-height:240px;line-height:1.6;background:#f7faf9}#copyStatus{min-height:24px;font-size:14px;color:#075d59;font-weight:700}footer{text-align:center;color:var(--muted);font-size:13px;padding:0 12px 24px}footer a{color:var(--accent)}[hidden]{display:none!important}.required{color:#9a3e17;font-size:12px}.clear{display:inline-block;width:auto;border:none;background:none;color:var(--muted);min-height:44px;font-weight:400;text-decoration:underline;padding:5px 0}.section{border-top:1px solid var(--line);padding-top:18px;margin-top:20px}.success{color:#075d59;font-size:14px;font-weight:700;margin-bottom:6px}.instruction{font-size:15px;margin:0 0 12px}.error{color:#a12d20;font-weight:700;font-size:14px}@media(max-width:390px){.pair{grid-template-columns:1fr;gap:0}.actions{grid-template-columns:1fr}.steps{gap:6px}.steps li{min-width:0;font-size:12px}.steps span{width:24px;height:24px}}
+:root{color-scheme:light;--ink:#17313c;--muted:#516670;--accent:#076a68;--line:#d4dfe0;--bg:#f2f6f5;--white:#fff}*{box-sizing:border-box}body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink)}header{background:#123e50;color:white;padding:26px 20px 32px}.wrap{max-width:680px;margin:auto}header .brand{font-size:14px;letter-spacing:.03em;color:#c4e4df;margin:0 0 10px}h1{font-size:clamp(26px,5.4vw,34px);line-height:1.25;margin:0 0 12px}header p{margin:0;color:#e3eff0}main{padding:18px 14px 36px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(16px,4vw,26px);margin-bottom:15px}h2{font-size:20px;line-height:1.35;margin:0 0 14px}p{margin:8px 0}.steps{display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0;margin:0 0 15px;font-weight:700;font-size:14px}.steps li{flex:1;min-width:95px;display:flex;align-items:center;gap:7px}.steps span{background:#e0f0ed;color:#075d59;border-radius:50%;width:27px;height:27px;display:grid;place-items:center;flex:none}.notice{padding:12px 14px;border-left:4px solid #63858b;background:#eaf1f2;border-radius:4px 9px 9px 4px;color:#284954;font-size:14px;margin:0 0 18px}.field{margin:0 0 17px}label{display:block;font-weight:700;margin-bottom:5px}label small{color:var(--muted);font-weight:400;font-size:13px;margin-left:5px}input,select,textarea,button{font:inherit}input,select,textarea{display:block;width:100%;background:#fff;border:1px solid #9faeb0;border-radius:8px;padding:11px 12px;min-height:48px;color:var(--ink)}input[type="date"],input[type="time"]{min-width:0;max-width:100%}textarea{resize:vertical;min-height:100px}select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='m5 8 5 5 5-5' fill='none' stroke='%23516670' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:36px}::placeholder{color:#6d7e85;opacity:1}input:focus,textarea:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid #96d2ca;outline-offset:2px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.help{font-size:13px;margin:5px 0 0;color:var(--muted)}button,.action{display:block;border-radius:9px;min-height:50px;font-weight:700;text-decoration:none;text-align:center;padding:12px 14px;cursor:pointer;border:1px solid transparent;width:100%}.primary{background:var(--accent);color:white}.secondary{background:#fff;border-color:#9eb7b8;color:#075d59}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.action{font-size:14px;min-width:0;padding:10px 5px}.sub{font-size:14px;color:var(--muted)}details{margin-top:14px}summary{cursor:pointer;font-weight:700;color:#075d59;padding:7px 0}#output{font-size:14px;min-height:240px;line-height:1.6;background:#f7faf9}#copyStatus{min-height:24px;font-size:14px;color:#075d59;font-weight:700}footer{text-align:center;color:var(--muted);font-size:13px;padding:0 12px 24px}footer a{color:var(--accent)}[hidden]{display:none!important}.required{color:#9a3e17;font-size:12px}.clear{display:inline-block;width:auto;border:none;background:none;color:var(--muted);min-height:44px;font-weight:400;text-decoration:underline;padding:5px 0}.section{border-top:1px solid var(--line);padding-top:18px;margin-top:20px}.success{color:#075d59;font-size:14px;font-weight:700;margin-bottom:6px}.instruction{font-size:15px;margin:0 0 12px}.error{color:#a12d20;font-weight:700;font-size:14px}@media(max-width:390px){.pair{grid-template-columns:1fr;gap:0}.actions{grid-template-columns:1fr}.steps{gap:6px}.steps li{min-width:0;font-size:12px}.steps span{width:24px;height:24px}}
 </style>
 </head>
 <body>
@@ -24,7 +24,18 @@
 <div class="field"><label for="city">都市</label><input id="city" name="city" placeholder="例：ダナン" maxlength="120"></div>
 </div>
 <div class="field"><label for="type">被害の種類</label><select id="type" name="type"><option value="不明">わからない・不明</option><option>スリ</option><option>置き引き</option><option>ひったくり</option><option>盗難（その他）</option><option>強盗</option><option>紛失（盗難か不明）</option></select><p class="help">盗まれたかどうか不明なときは「紛失（盗難か不明）」を選んでください。</p></div>
-<div class="field"><label for="when">被害日時・時間帯</label><input id="when" name="when" placeholder="例：2026年12月22日 14〜15時ごろ" maxlength="300"></div>
+<div class="field"><label for="incidentDate">被害日（現地の日付）</label><input type="date" id="incidentDate" name="incidentDate" aria-describedby="dateHelp"><p class="help" id="dateHelp">カレンダーから選択してください。日付がわからない場合は空欄で構いません。</p></div>
+<div class="field"><label for="timeMode">被害時刻・時間帯（現地時間）</label>
+<select id="timeMode" name="timeMode" aria-describedby="timeHelp">
+<option value="unknown" selected>わからない（不明）</option>
+<option value="time">時刻を入力する（14時30分ごろなど）</option>
+<option value="午前中">午前中</option>
+<option value="午後">午後</option>
+<option value="夜">夜</option>
+</select>
+<p class="help" id="timeHelp">被害が起きた時刻を選択してください。正確な時刻でなくても構いません。気づいた時刻しかわからない場合は「わからない」を選択し、追加情報に記入してください。</p>
+<div id="clockField" hidden style="margin-top:12px"><label for="incidentTime">時刻</label><input type="text" id="incidentTime" name="incidentTime" placeholder="例：14時30分ごろ" maxlength="200" disabled><p class="help">正確な時刻でなくても構いません。わかる範囲で入力してください。</p></div>
+</div>
 <div class="field"><label for="where">被害場所</label><input id="where" name="where" placeholder="例：ハン市場の入口付近" maxlength="400"></div>
 <div class="field"><label for="items">被害品・金額</label><textarea id="items" name="items" rows="4" placeholder="例：財布 1個（約5,000円）&#10;現金 約500,000 VND&#10;クレジットカード 1枚" maxlength="3000"></textarea><p class="help">1品ずつ、数量・金額・通貨がわかれば記入してください。カード番号やパスポート番号は入力しないでください。</p></div>
 <div class="field"><label for="details">何が起きましたか？</label><textarea id="details" name="details" rows="4" placeholder="例：市場で買い物した後、財布がなくなっていることに気づいた。盗まれる瞬間は見ていない。" maxlength="4000"></textarea></div>
@@ -54,10 +65,23 @@
 <script>
 "use strict";
 const form=document.getElementById("form"), result=document.getElementById("result"), output=document.getElementById("output"), status=document.getElementById("copyStatus"), preview=document.getElementById("preview"), error=document.getElementById("error");
+const timeMode=document.getElementById("timeMode"), incidentTime=document.getElementById("incidentTime"), clockField=document.getElementById("clockField");
+function syncTimeFields(){
+ const clock=timeMode.value==="time";
+ clockField.hidden=!clock;incidentTime.disabled=!clock;incidentTime.required=clock;
+ if(!clock)incidentTime.value="";
+}
+timeMode.addEventListener("change",syncTimeFields);
+syncTimeFields();
+function formatIncidentTime(data){
+ const mode=data.timeMode;
+ if(mode==="time")return String(data.incidentTime??"").trim()||"不明";
+ return ["午前中","午後","夜"].includes(mode)?mode:"不明";
+}
 function buildPrompt(data){
  const get=(key)=>String(data[key]??"").trim()||"不明";
- const fields=[["国・地域","country"],["都市","city"],["被害の種類","type"],["被害日時・時間帯","when"],["被害場所","where"],["被害品・金額（原文）","items"],["被害状況","details"],["被害に気づいた日時・場所","discovered"],["証拠・資料","evidence"],["希望する現地語","language"]];
- const facts=Object.fromEntries(fields.map(([label,key])=>[label,get(key)]));
+ const fields=[["国・地域","country"],["都市","city"],["被害の種類","type"],["被害日（現地日付）","incidentDate"],["被害時刻・時間帯（現地時間）","incidentTimeFormatted"],["被害場所","where"],["被害品・金額（原文）","items"],["被害状況","details"],["被害に気づいた日時・場所","discovered"],["証拠・資料","evidence"],["希望する現地語","language"]];
+ const facts=Object.fromEntries(fields.map(([label,key])=>[label,key==="incidentTimeFormatted"?formatIncidentTime(data):get(key)]));
  return [
  "あなたは、海外旅行中の日本人旅行者が現地警察に被害を届け出る際の翻訳・書類作成を支援するアシスタントです。次の情報を基に、旅行者本人が警察官に提示する被害状況説明書兼ポリスレポート発行依頼書を作成してください。",
  "",
@@ -67,7 +91,7 @@ function buildPrompt(data){
  "【作成条件】",
  "1. 警察提出用は英語と、その地域の警察で使用される適切な現地語を併記してください。現地語の指定があれば優先し、適切な言語を特定できない場合は英語版を先に出力し、その旨を日本語で伝えてください。英語が現地語の場合は重複不要です。",
  "2. 書類の冒頭に、外国人観光客（日本人）であること、入力に基づく被害の概要、被害を届け出たいこと、海外旅行保険の申請のために警察が発行する正式な被害届の受理証明・ポリスレポート等を取得したいこと、現地語での会話が難しいため資料を準備したことを、英語と現地語で簡潔かつ丁寧に書いてください。事件の種類が不明な場合は断定せず、届け出たい事実を述べてください。",
- "3. 続いて、被害日時、被害場所、発覚日時・場所、被害状況、被害品（品目・数量・金額・通貨）、証拠・資料を見やすく整理してください。通貨を混ぜた合計や、根拠のない換算はしないでください。",
+ "3. 続いて、被害日と被害時刻・時間帯を別々の項目にし、被害場所、発覚日時・場所、被害状況、被害品（品目・数量・金額・通貨）、証拠・資料を見やすく整理してください。時刻は現地時間として扱い、概算や時間帯はそのまま示してください。発覚時刻を被害時刻として代用しないでください。通貨を混ぜた合計や、根拠のない換算はしないでください。",
  "4. 氏名、国籍（日本）、パスポート番号、滞在先、連絡先、署名、作成日の記入欄を設けてください。国籍以外は空欄とし、個人情報を追加で入力させないでください。",
  "5. 入力から明らかな事実・推測・不明を区別し、日時や場所、被害額、被害品などを勝手に補完・創作しないでください。不明項目は不明と記載し、盗難が確認できない場合は盗難と断定しないでください。",
  "6. 警察の捜査を拒否する表現は使わず、必要な追加手続きや所定の用紙があれば教えてほしいと丁寧に依頼してください。現地警察の公式書類・受付番号・証明印・発行済みの文書を模倣したり、発行や保険適用を保証したりしないでください。",
@@ -87,7 +111,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
  try{if(!navigator.clipboard?.writeText)throw new Error("clipboard unavailable");await navigator.clipboard.writeText(output.value);status.textContent="コピーしました。AIを開いて貼り付けてください。";}
  catch{preview.open=true;output.focus();output.select();try{if(document.execCommand("copy")){status.textContent="コピーしました。AIを開いて貼り付けてください。";return;}}catch{}status.textContent="自動コピーできませんでした。選択した文章を手動でコピーしてください。";}
 });
-document.getElementById("clear").addEventListener("click",()=>{if(!confirm("入力した内容をすべて消去しますか？"))return;form.reset();output.value="";status.textContent="";result.hidden=true;error.hidden=true;form.elements.country.focus();});
+document.getElementById("clear").addEventListener("click",()=>{if(!confirm("入力した内容をすべて消去しますか？"))return;form.reset();syncTimeFields();output.value="";status.textContent="";result.hidden=true;error.hidden=true;form.elements.country.focus();});
 </script>
 </body>
 </html>
